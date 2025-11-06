@@ -1,0 +1,70 @@
+
+.heading h1{
+    text-align: center;
+  
+    color: #333;
+        margin-left: -900px;
+    font-size: 50px;
+    margin: 55px;
+    padding:55px;
+    
+}
+.input{
+   background-color: silver;
+   margin-left: 360px;
+   height: 500px;
+   width:780px;
+   padding:10px;
+}
+.input .inp{
+    margin-left: 50px;
+    font-size: 20px;
+    color: #333;
+    
+}
+.input label{
+    margin-top: 20px;
+    font-weight: bold;
+    color: #333;
+    font-size: 18px;
+    margin-right: 10px;
+    margin-top: 15px;
+    display: inline-block;
+
+}
+.input input {
+    height: 30px;
+    width: 300px;
+    font-size: 17px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+.input select{
+    height: 45px;
+    width:300px;
+    border-radius: 5px;
+}
+.input .inp2{
+    margin-left: 400px;
+    margin-top: -370px;
+    font-size: 20px;
+    color: #333;
+}   
+.input .btn{
+    margin-left: 50px;
+    margin-top: 40px;
+    height: 50px;
+    width: 200px;
+    font-size: 18px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.input .btn:hover{
+    background-color: #ee7912;
+    transition: calc(3s);
+}

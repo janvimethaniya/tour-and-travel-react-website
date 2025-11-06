@@ -1,0 +1,32 @@
+
+.journy img{
+    width: 40%;
+    height: 600px;
+    object-fit: cover;
+    position: relative;
+    border-radius: 70%;
+    padding:45px;
+}
+.best{
+    float: right;
+    color: rgb(22, 19, 19);
+    padding:45px;
+    margin-top: 100px;
+}
+.best h1{
+    font-size: 50px;
+   
+}
+.best p{
+    font-size: 20px;
+    margin-top: 45px;
+}
+.start{
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #ff5a5f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

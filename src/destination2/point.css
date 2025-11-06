@@ -1,0 +1,43 @@
+
+
+.desti1{
+    padding:45px;
+    float: left;
+    
+}
+.desti1 h2{
+    color: #121212;
+    font-size: 30px;
+    margin-bottom: 10px;
+margin-left: 878px;
+
+
+}
+.desti1 p{
+    color: #181818;
+    font-size: 18px;
+    line-height: 1.5;
+   margin-left: 778px;
+    width:678px;
+}
+#box4{
+    float: left;
+    margin: 15px;
+    margin-top: -550px;
+    height: 60vh;
+    width:20%;
+    margin-left: 75px;
+    border-radius: 5%
+    
+
+}
+#box5{
+    float: right;
+    margin: 15px;
+    margin-top: -500px;
+    height: 60vh;
+    width:20%;
+      border-radius: 5%;
+       margin-right: 785px;
+
+} 

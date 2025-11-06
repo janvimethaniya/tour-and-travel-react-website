@@ -1,0 +1,56 @@
+.destination{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 10px;
+    
+
+}
+.destination h1{
+    color: #040505;
+    font-size: 45px;
+    margin-bottom: 10px;
+   margin-left:555px;
+
+}
+.destination p{
+    color: #080808;
+    font-size: 20px;
+    line-height: 1.5;
+    margin-left:455px;
+
+
+}
+.desti h2{
+    color: #121212;
+    font-size: 30px;
+    margin-bottom: 10px;
+margin-left: 78px;
+
+}
+.desti p{
+    color: #181818;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-left: 78px;
+    width:678px;
+}
+#box{
+    float: right;
+    margin: 15px;
+    margin-top: -350px;
+    height: 50vh;
+    width:20%;
+    margin-right: 105px;
+    border-radius: 5%
+    
+
+}
+#box1{
+    float: right;
+    margin: 15px;
+    margin-top: -400px;
+    height: 50vh;
+    width:20%;
+      border-radius: 5%
+
+}

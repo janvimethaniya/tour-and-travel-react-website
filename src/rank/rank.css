@@ -1,0 +1,34 @@
+.rank {
+  background-color: #636f9d;
+  padding: 50px 0;
+  text-align: center;
+  padding: 45px;
+  margin: 45px;
+}
+
+.color {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.color div {
+  background-color: white;
+  border-radius: 10px;
+  width: 200px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.color h1 {
+  font-size: 2rem;
+  color: #333;
+}
+
+.color span {
+  display: block;
+  color: #777;
+  font-size: 1rem;
+  margin-top: 5px;
+}
